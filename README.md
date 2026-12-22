@@ -2,6 +2,8 @@
 
 A client-side add-on for ThunderHack-Recode on Fabric 26.2. It provides four modules:
 
+![ClickGUI preview with the add-on modules visible](screenshots/clickgui-preview.png)
+
 | Module | What it records |
 | --- | --- |
 | `BaseFinder` | Candidate base chunks with many container block entities, their coordinates, and occupied slots. |
