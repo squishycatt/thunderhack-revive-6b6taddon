@@ -20,6 +20,8 @@ A client-side add-on for ThunderHack-Recode on Fabric 26.2. It provides four mod
 
 Base and stash discovery only inspects chunks ThunderHack already knows are loaded. It never requests chunks from the server. Its chunk work is spread across ticks and controlled by each module's `Chunks per tick` setting. Portal links are inferred from the last nearby nether portal before a dimension transition and the first nearby portal afterwards, so verify coordinates in-game. Inventory snapshots reflect the most recent periodic client snapshot and may miss a change immediately before death.
 
+Module descriptions are localized in English and Russian and use ThunderHack's normal ClickGUI/ThunderGui description keys.
+
 The add-on was built and loaded in a Minecraft 26.2 client smoke run, where all four modules registered. The feature logs have not been validated on a live 6b6t server. Feedback: `danyajojo` on Discord.
 
 ## Build
@@ -33,7 +35,9 @@ Requires Java 25 and Gradle (the wrapper is included). Build ThunderHack-Recode 
 Or point Gradle at an API JAR explicitly:
 
 ```bash
-./gradlew clean build -PthunderhackJar=/path/to/thunderhack-1.7.0-beta.18+mc26.2.jar
+./gradlew clean build -PthunderhackJar=/path/to/thunderhack-1.7.0-beta.20+mc26.2.jar
 ```
+
+The default API JAR is `../ThunderHack-Recode-26.2/dist/beta.20/thunderhack-1.7.0-beta.20+mc26.2.jar`.
 
 The distributable JAR is written to `build/libs/`.

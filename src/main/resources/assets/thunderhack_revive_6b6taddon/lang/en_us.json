@@ -1,0 +1,6 @@
+{
+  "descriptions.misc.basefinder": "Finds loaded chunks with many containers and logs their coordinates.",
+  "descriptions.misc.stashlogger6b6t": "Records container contents in stash chunks and logs changes.",
+  "descriptions.misc.portalnetwork": "Records found nether portals and infers links across dimension changes.",
+  "descriptions.player.deathcache": "Stores your last 100 deaths and the last inventory snapshot."
+}

@@ -23,6 +23,6 @@ public final class SixB6TAddon implements IAddon {
     @Override public String getName() { return "ThunderHack Revive 6b6t Addon"; }
     @Override public String getAuthor() { return "danyajojo"; }
     @Override public String getRepo() { return "https://github.com/squishycatt/thunderhack-revive-6b6taddon"; }
-    @Override public String getVersion() { return "1.0.0"; }
+    @Override public String getVersion() { return "1.0.1"; }
     @Override public String getDescription() { return "Base and stash discovery, portal notes, and death inventory snapshots."; }
 }

@@ -11,7 +11,7 @@ repositories {
     mavenCentral()
 }
 
-def defaultApiJar = rootProject.file('../ThunderHack-Recode-26.2/build/libs/thunderhack-1.7.0-beta.18+mc26.2.jar')
+def defaultApiJar = rootProject.file('../ThunderHack-Recode-26.2/dist/beta.20/thunderhack-1.7.0-beta.20+mc26.2.jar')
 def apiJarPath = providers.gradleProperty('thunderhackJar')
         .orElse(defaultApiJar.absolutePath)
         .get()
