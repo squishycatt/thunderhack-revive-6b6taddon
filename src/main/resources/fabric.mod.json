@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "thunderhack_revive_6b6taddon",
+  "version": "${version}",
+  "name": "ThunderHack Revive 6b6t Addon",
+  "description": "Base Finder, Stash Logger, Portal Network, and Death Cache modules.",
+  "environment": "client",
+  "entrypoints": {
+    "thunderhack": [
+      "com.thunderhack.revive6b6t.SixB6TAddon"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.2",
+    "fabric-api": "*",
+    "thunderhack": ">=1.7.0-beta.18+mc26.2"
+  }
+}
